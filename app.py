@@ -411,6 +411,7 @@ if start_btn:
                     y_spectrum_max = 0.2
                 ax.set_ylim(0, y_spectrum_max)
 
+
                 ax.set_xlabel("Frequency (Hz)", color="#cbd5e1", fontsize=8)
                 ax.set_ylabel("Amplitude", color="#cbd5e1", fontsize=8)
                 ax.tick_params(colors="#cbd5e1", labelsize=8)
